@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "chapter": 87,
+  "bookId": "tianming-fanpai",
+  "createdAt": "2026-11-30T01:10:10.000Z",
+  "status": "published",
+  "characters": 3360,
+  "sha256": "7a546b212575ba33e47726a47e5492bf19811562f8549e73340a7c28952f8d17",
+  "publishedAt": "2026-11-30T01:10:10.000Z",
+  "platforms": {
+    "fanqie": {
+      "status": "skipped",
+      "updatedAt": "2026-11-30T01:10:10.000Z"
+    },
+    "qimao": {
+      "status": "pending",
+      "updatedAt": "2026-11-30T01:10:10.000Z"
+    }
+  },
+  "note": "台账由 sync_ledgers.py 于 2026-11-30 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。"
+}
