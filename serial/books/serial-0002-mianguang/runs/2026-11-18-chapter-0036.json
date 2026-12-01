@@ -9,9 +9,8 @@
   "publishedAt": "2026-11-18T01:10:11.000Z",
   "platforms": {
     "fanqie": {
-      "status": "pending",
-      "updatedAt": "2026-12-01T19:02:40.687359+08:00",
-      "error": null
+      "status": "draft_saved",
+      "updatedAt": "2026-12-01T11:04:47.162Z"
     },
     "qimao": {
       "status": "skipped",
@@ -26,6 +25,8 @@
     "sourceSha256": "761c9f8d9b93308276a40812e5bc9d95b3f8d381d44382fd6b6491757abce582",
     "publishedBoundary": 34,
     "previousPlatformStatus": "draft_saved",
-    "cloudRefreshRequired": true
+    "cloudRefreshRequired": false,
+    "cloudVerifiedAt": "2026-12-01T11:04:47.164Z",
+    "cloudBodySha256": "69b0f9ec38a1172bd7e8dfe91a0cb004da1e61ea106928c8b048a57ab0baedcd"
   }
 }
