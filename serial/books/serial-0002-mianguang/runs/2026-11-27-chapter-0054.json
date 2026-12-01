@@ -4,18 +4,28 @@
   "bookId": "serial-0002-mianguang",
   "createdAt": "2026-11-27T01:10:09.000Z",
   "status": "published",
-  "characters": 3146,
-  "sha256": "78f040f8ed00667630f3ab5bd0f4856f8bb805e3e4cfd0817575635f345aaf01",
+  "characters": 2849,
+  "sha256": "f058e0ca226a758425ca3b71646743697509003b609c6bd1d05398c80f5aea8a",
   "publishedAt": "2026-11-27T01:10:09.000Z",
   "platforms": {
     "fanqie": {
       "status": "pending",
-      "updatedAt": "2026-11-27T01:10:09.000Z"
+      "updatedAt": "2026-12-01T19:02:40.737099+08:00",
+      "error": null
     },
     "qimao": {
       "status": "skipped",
       "updatedAt": "2026-11-27T01:10:09.000Z"
     }
   },
-  "note": "台账由 sync_ledgers.py 于 2026-11-27 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。"
+  "note": "台账由 sync_ledgers.py 于 2026-11-27 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。",
+  "editorialRevision": {
+    "at": "2026-12-01T19:02:40.737521+08:00",
+    "model": "gemini-4-neon-high",
+    "originalSha256": "78f040f8ed00667630f3ab5bd0f4856f8bb805e3e4cfd0817575635f345aaf01",
+    "sourceSha256": "f058e0ca226a758425ca3b71646743697509003b609c6bd1d05398c80f5aea8a",
+    "publishedBoundary": 34,
+    "previousPlatformStatus": "pending",
+    "cloudRefreshRequired": false
+  }
 }
