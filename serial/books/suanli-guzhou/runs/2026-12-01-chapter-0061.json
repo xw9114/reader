@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "chapter": 61,
+  "bookId": "suanli-guzhou",
+  "createdAt": "2026-12-02T01:10:10.000Z",
+  "status": "published",
+  "characters": 2720,
+  "sha256": "fe8809ef605fbd996f3e26547fec539006a8e1c7579e2e5c2e1ac1c3e34ac9d9",
+  "publishedAt": "2026-12-02T01:10:10.000Z",
+  "platforms": {
+    "fanqie": {
+      "status": "pending",
+      "updatedAt": "2026-12-02T01:10:10.000Z"
+    },
+    "qimao": {
+      "status": "skipped",
+      "updatedAt": "2026-12-02T01:10:10.000Z"
+    }
+  },
+  "note": "台账由 sync_ledgers.py 于 2026-12-02 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。"
+}
