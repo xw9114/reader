@@ -10,11 +10,9 @@
   "platforms": {
     "fanqie": {
       "platformCode": "-1020",
-      "retryAfter": "2026-12-03T16:00:00.000Z",
-      "retryPolicy": "next_beijing_day_not_guaranteed_reset",
-      "status": "waiting_platform_limit",
-      "error": "更新连载模式作品数超出每日上限",
-      "updatedAt": "2026-12-03T01:12:30.844Z"
+      "status": "failed",
+      "error": "更新连载/半连载模式作品数超出每日上限",
+      "updatedAt": "2026-12-04T01:14:03.933Z"
     },
     "qimao": {
       "status": "skipped",
