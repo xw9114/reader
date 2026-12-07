@@ -9,9 +9,8 @@
   "publishedAt": "2026-11-21T01:10:10.000Z",
   "platforms": {
     "fanqie": {
-      "status": "pending",
-      "updatedAt": "2026-12-01T19:02:40.704038+08:00",
-      "error": null
+      "status": "draft_saved",
+      "updatedAt": "2026-12-07T01:11:04.794Z"
     },
     "qimao": {
       "status": "skipped",
