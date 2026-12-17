@@ -9,10 +9,8 @@
   "publishedAt": "2026-11-19T01:10:11.000Z",
   "platforms": {
     "fanqie": {
-      "platformCode": "-1020",
-      "status": "failed",
-      "error": "更新连载/半连载模式作品数超出每日上限",
-      "updatedAt": "2026-12-16T01:15:46.236Z"
+      "status": "published",
+      "updatedAt": "2026-12-17T01:13:11.704Z"
     },
     "qimao": {
       "status": "skipped",
