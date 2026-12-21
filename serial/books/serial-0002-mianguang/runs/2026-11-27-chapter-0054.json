@@ -9,8 +9,9 @@
   "publishedAt": "2026-11-27T01:10:09.000Z",
   "platforms": {
     "fanqie": {
-      "status": "draft_saved",
-      "updatedAt": "2026-12-19T01:12:43.021Z"
+      "status": "failed",
+      "error": "locator.evaluate: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[contenteditable=true]:not([data-placeholder*=有话说]):not([id*=message])').first()\n",
+      "updatedAt": "2026-12-21T01:25:19.324Z"
     },
     "qimao": {
       "status": "skipped",
