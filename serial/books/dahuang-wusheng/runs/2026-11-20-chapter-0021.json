@@ -10,8 +10,8 @@
   "platforms": {
     "fanqie": {
       "status": "failed",
-      "error": "未识别新版编辑器的标题框或正文编辑器",
-      "updatedAt": "2026-12-22T02:07:44.037Z"
+      "error": "平台要求登录或验证码验证",
+      "updatedAt": "2026-12-23T01:10:14.949Z"
     },
     "qimao": {
       "status": "skipped",
