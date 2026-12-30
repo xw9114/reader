@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "chapter": 34,
+  "bookId": "dahuang-wusheng",
+  "createdAt": "2026-12-30T01:10:11.000Z",
+  "status": "published",
+  "characters": 2602,
+  "sha256": "0f6bf7c67e432204159cf029f2ceef13ec45a6c1fd333b5462379bbf9fbeb6cb",
+  "publishedAt": "2026-12-30T01:10:11.000Z",
+  "platforms": {
+    "fanqie": {
+      "status": "pending",
+      "updatedAt": "2026-12-30T01:10:11.000Z"
+    },
+    "qimao": {
+      "status": "skipped",
+      "updatedAt": "2026-12-30T01:10:11.000Z"
+    }
+  },
+  "note": "台账由 sync_ledgers.py 于 2026-12-30 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。"
+}

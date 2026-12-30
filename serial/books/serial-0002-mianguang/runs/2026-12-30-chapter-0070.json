@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "chapter": 70,
+  "bookId": "serial-0002-mianguang",
+  "createdAt": "2026-12-30T01:10:11.000Z",
+  "status": "published",
+  "characters": 2910,
+  "sha256": "a5ed9231dda00af8c2b6729c6324cd5672b1ec1fb17b83acf1bb421d942a7c65",
+  "publishedAt": "2026-12-30T01:10:11.000Z",
+  "platforms": {
+    "fanqie": {
+      "status": "pending",
+      "updatedAt": "2026-12-30T01:10:11.000Z"
+    },
+    "qimao": {
+      "status": "skipped",
+      "updatedAt": "2026-12-30T01:10:11.000Z"
+    }
+  },
+  "note": "台账由 sync_ledgers.py 于 2026-12-30 自动补建（正文已入库、台账缺失）；平台状态继承本书已有台账的 skipped 标记，其余为 pending。createdAt/publishedAt 为补建时间。"
+}
